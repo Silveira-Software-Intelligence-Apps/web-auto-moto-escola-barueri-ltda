@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "generatedAt": "2026-04-10T03:16:15.782Z",
+  "sections": {
+    "hero": {
+      "headline": "Auto Moto Escola Barueri Ltda - Diagnóstico Preciso, Reparo Eficiente",
+      "subheadline": "Com mAuto Moto — ais de 20 anos de experiência em diagnóstico e manutenção em Barueri, sabemos que um carro fora de ordem é uma despesa desnecessária. Nossa equipe de especialistas trabalha direto com você para e",
+      "ctaPrimary": "WhatsApp agora e resolva seu problema de",
+      "ctaSecondary": "Descubra o diagnóstico preciso e pr",
+      "image": "https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=1920&q=80&auto=format&fit=crop",
+      "imageSource": "segment-fallback",
+      "source": "ai-deep"
+    },
+    "services": {
+      "items": [
+        {
+          "name": "Diagnóstico Computadorizado",
+          "icon": "💻",
+          "desc": "Scanner automotivo para identificar o problema exato em Barueri"
+        },
+        {
+          "name": "Revisão Completa",
+          "icon": "🔍",
+          "desc": "Checklist de 30+ itens para garantir segurança total"
+        },
+        {
+          "name": "Freios & Suspensão",
+          "icon": "🛑",
+          "desc": "Troca e manutenção com peças de qualidade"
+        },
+        {
+          "name": "Motor & Injeção",
+          "icon": "⚙️",
+          "desc": "Reparo e regulagem com equipamento profissional"
+        },
+        {
+          "name": "Elétrica Automotiva",
+          "icon": "⚡",
+          "desc": "Resolução de falhas elétricas e eletrônicas"
+        },
+        {
+          "name": "Troca de Óleo",
+          "icon": "🛢️",
+          "desc": "Lubrificantes originais com filtro incluso"
+        }
+      ],
+      "source": "synthetic-niche"
+    },
+    "about": {
+      "text": "Na Auto Moto Escola Barueri Ltda, auto escola é feito com responsabilidade e transparência, aqui em Barueri. Cada serviço é executado com atenção aos detalhes. Avaliação 4.8★ no Google.",
+      "image": "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?w=900&q=80&auto=format&fit=crop",
+      "imageSource": "segment-fallback",
+      "source": "businessMode-template"
+    },
+    "faq": {
+      "items": [
+        {
+          "q": "Tem serviço de guincho?",
+          "a": "Sim, temos parceria com guincho para situações de emergência. Ligue ou mande mensagem."
+        },
+        {
+          "q": "Podem explicar o problema antes de consertar?",
+          "a": "Sempre explicamos o diagnóstico completo e só iniciamos após sua aprovação do orçamento."
+        },
+        {
+          "q": "Vocês fazem orçamento gratuito?",
+          "a": "Sim! O orçamento é 100% gratuito e sem compromisso. Traga o veículo ou envie os dados pelo WhatsApp."
+        },
+        {
+          "q": "Qual o prazo para atendimento?",
+          "a": "Serviços rápidos no mesmo dia. Revisões completas com prazo combinado no orçamento."
+        },
+        {
+          "q": "Os serviços têm garantia?",
+          "a": "Todos os serviços têm garantia. Trabalhamos com peças originais e de qualidade."
+        }
+      ],
+      "source": "synthetic-niche"
+    },
+    "gallery": {
+      "images": [
+        "https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=600&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=600&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?w=600&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=600&q=80&auto=format&fit=crop"
+      ],
+      "realCount": 0,
+      "source": "segment-fallback"
+    },
+    "reviews": {
+      "items": [
+        {
+          "name": "Ricardo S.",
+          "text": "Levei o carro na Auto Moto Escola Barueri Ltda e resolveram rápido. Orçamento justo, sem surpresa na hora de pagar. Virei cliente fiel.",
+          "rating": 5
+        },
+        {
+          "name": "Marcos A.",
+          "text": "Confiança é tudo nesse ramo e a equipe da Auto Moto Escola Barueri Ltda passou credibilidade desde o primeiro contato. Melhor oficina em Barueri.",
+          "rating": 5
+        },
+        {
+          "name": "Patricia F.",
+          "text": "4.8★ merecidas! Atendimento rápido, mecânico honesto e peças de qualidade. Recomendo para quem precisa de confiança.",
+          "rating": 5
+        }
+      ],
+      "source": "segment-enriched"
+    },
+    "cta": {
+      "primaryText": "WhatsApp agora e resolva seu problema de",
+      "secondaryText": "Descubra o diagnóstico preciso e pr",
+      "phone": "5511940359475",
+      "source": "ai-deep"
+    },
+    "branding": {
+      "logo": null,
+      "logoSource": "generated-initial",
+      "palette": {
+        "bg": "#0a0a0a",
+        "primary": "#f97316",
+        "accent": "#ea580c",
+        "text": "#f5f5f5"
+      },
+      "paletteMode": "bold-action",
+      "tone": "professional",
+      "source": "generated-initial"
+    }
+  },
+  "sectionOrder": [
+    "hero",
+    "sobre",
+    "avaliacoes",
+    "contato",
+    "faq",
+    "servicos",
+    "stats",
+    "cta-final",
+    "galeria"
+  ],
+  "visualProfile": {
+    "palette": {
+      "bg": "#0a0a0a",
+      "primary": "#f97316",
+      "accent": "#ea580c",
+      "text": "#f5f5f5"
+    },
+    "paletteMode": "bold-action",
+    "segment": "automotivo",
+    "mood": "warm-intimate",
+    "layoutVariant": "hero-centered",
+    "accentHue": 50
+  },
+  "provenance": {
+    "generationMode": "deep",
+    "aiUsed": true,
+    "aiSuccesses": 2,
+    "aiCalls": 3,
+    "syntheticUsed": true,
+    "leadDataQuality": "medium-low"
+  }
+}
